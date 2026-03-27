@@ -9,6 +9,10 @@ A responsive web application for booking movie tickets, built with HTML, CSS, an
 - **Client-side Seat Selection**: Interactive seat grid with visual feedback.
 - **Billing Workflow**: Complete booking process with payment simulation.
 
+## Demo
+
+🚀 **Live Demo**: [View on GitHub Pages](https://megsssss.github.io/movie-ticket-booking/)
+
 ## How to Run
 
 1. Open `index.html` in a web browser.
@@ -19,7 +23,7 @@ A responsive web application for booking movie tickets, built with HTML, CSS, an
 ## Technologies Used
 
 - HTML5
-- CSS3 (Responsive design)
+- CSS3 (Responsive design with animations)
 - JavaScript (ES6+)
 
 ## Project Structure
@@ -32,3 +36,7 @@ movie-ticket-booking/
 └── js/
     └── script.js
 ```
+
+## Contributing
+
+Feel free to fork this repository and submit pull requests!
