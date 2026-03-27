@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Movie Ticket Booking System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Online Movie Ticket Booking</h1>
+        <nav>
+            <button id="home-btn">Home</button>
+        </nav>
+    </header>
+    <main>
+        <section id="movie-list">
+            <h2>Available Movies</h2>
+            <div id="movies-container"></div>
+        </section>
+        <section id="seat-selection" class="hidden">
+            <h2>Select Seats for <span id="selected-movie-title"></span></h2>
+            <div id="seat-grid"></div>
+            <div id="price-summary">
+                <p>Selected Seats: <span id="selected-seats-count">0</span></p>
+                <p>Total Price: <span id="total-price">₹0</span></p>
+            </div>
+            <button id="book-tickets-btn">Proceed to Billing</button>
+        </section>
+        <section id="billing" class="hidden">
+            <h2>Billing Details</h2>
+            <div id="bill-summary"></div>
+            <form id="payment-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <label for="card">Card Number:</label>
+                <input type="text" id="card" required>
+                <button type="submit">Complete Booking</button>
+            </form>
+        </section>
+        <section id="confirmation" class="hidden">
+            <h2>Booking Confirmed!</h2>
+            <p>Thank you for your booking. Check your email for details.</p>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
